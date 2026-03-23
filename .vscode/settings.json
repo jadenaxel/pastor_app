@@ -1,7 +1,49 @@
 {
-  "editor.codeActionsOnSave": {
-    "source.fixAll": "explicit",
-    "source.organizeImports": "explicit",
-    "source.sortMembers": "explicit"
-  }
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit",
+        "source.sortMembers": "explicit"
+    },
+    "projectColors.mainColor": "#24e56b",
+    "window.title": "pastor",
+    "workbench.colorCustomizations": {
+        "statusBarItem.warningBackground": "#24e56b",
+        "statusBarItem.warningForeground": "#000000",
+        "statusBarItem.warningHoverBackground": "#24e56b",
+        "statusBarItem.warningHoverForeground": "#00000090",
+        "statusBarItem.remoteBackground": "#31f278",
+        "statusBarItem.remoteForeground": "#000000",
+        "statusBarItem.remoteHoverBackground": "#3eff85",
+        "statusBarItem.remoteHoverForeground": "#00000090",
+        "statusBar.background": "#24e56b",
+        "statusBar.foreground": "#000000",
+        "statusBar.border": "#24e56b",
+        "statusBar.debuggingBackground": "#24e56b",
+        "statusBar.debuggingForeground": "#000000",
+        "statusBar.debuggingBorder": "#24e56b",
+        "statusBar.noFolderBackground": "#24e56b",
+        "statusBar.noFolderForeground": "#000000",
+        "statusBar.noFolderBorder": "#24e56b",
+        "statusBar.prominentBackground": "#24e56b",
+        "statusBar.prominentForeground": "#000000",
+        "statusBar.prominentHoverBackground": "#24e56b",
+        "statusBar.prominentHoverForeground": "#00000090",
+        "focusBorder": "#24e56b99",
+        "progressBar.background": "#24e56b",
+        "textLink.foreground": "#64ffab",
+        "textLink.activeForeground": "#71ffb8",
+        "selection.background": "#17d85e",
+        "list.highlightForeground": "#24e56b",
+        "list.focusAndSelectionOutline": "#24e56b99",
+        "button.background": "#24e56b",
+        "button.foreground": "#000000",
+        "button.hoverBackground": "#31f278",
+        "tab.activeBorderTop": "#31f278",
+        "pickerGroup.foreground": "#31f278",
+        "list.activeSelectionBackground": "#24e56b4d",
+        "panelTitle.activeBorder": "#31f278",
+        "activityBar.activeBorder": "#24e56b",
+        "activityBarBadge.foreground": "#000000",
+        "activityBarBadge.background": "#24e56b"
+    }
 }
