@@ -36,7 +36,7 @@ type SectionHeadingProps = {
   actionHref?: Href;
 };
 
-const navItems: Array<{ label: string; href: AppRoute }> = [
+const navItems: { label: string; href: AppRoute }[] = [
   { label: 'INICIO', href: '/' },
   { label: 'PREDICADORES', href: '/predicadores' },
   { label: 'ACTIVIDADES', href: '/actividades' },
